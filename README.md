@@ -1,3 +1,5 @@
+⚠️ Discontinued Project
+---
 # Mob Shooter
 
 Mob Shooter is a basic 2D survival shooter game developed for Windows using the **Godot Game Engine** and **GDScript**. This project demonstrates the implementation of core game mechanics including physics calculations, vector mathematics, and problem-solving logic.
